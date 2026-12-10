@@ -2,9 +2,12 @@
  "site": {
   "title": "Spirited Pairs",
   "tagline": "Cigar & whiskey pairings, reviewed.",
-  "about": "Reviewing cigars and whiskey as well as the people we meet while on this journey. New episodes show up here automatically as soon as they post on YouTube.",
-  "contact_email": ""
+  "about": "Reviewing cigars and whiskey as well as the people we meet while on this journey. New episodes show up here automatically as soon as they post on YouTube."
  },
+ "contact": [
+  "moc.sriapdetirips",
+  "rj"
+ ],
  "social": {
   "youtube": "https://www.youtube.com/@SpiritedPairs",
   "instagram": "",
