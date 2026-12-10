@@ -47,10 +47,18 @@
 
   // Site text
   if (site.about) $("about-text").textContent = site.about;
-  if (site.contact_email) {
+  // The address arrives scrambled (see update.py) and is only assembled when clicked.
+  if (Array.isArray(data.contact) && data.contact.length === 2) {
     const c = $("contact");
-    c.href = `mailto:${site.contact_email}`;
+    c.href = "#about";
     c.hidden = false;
+    c.addEventListener("click", (e) => {
+      e.preventDefault();
+      const [domain, user] = data.contact.map((s) => [...s].reverse().join(""));
+      const address = `${user}@${domain}`;
+      c.textContent = address; // shown too, for visitors without an email app
+      window.location.href = `mailto:${address}?subject=${encodeURIComponent("Spirited Pairs")}`;
+    });
   }
   document.querySelectorAll("[data-channel]").forEach((a) => (a.href = `${channel}?sub_confirmation=1`));
   $("year").textContent = new Date().getFullYear();

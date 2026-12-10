@@ -170,8 +170,19 @@ def build_output(cfg, videos):
         item.update(overrides.get(v["id"], {}))
         out.append(item)
     featured = cfg.get("featured_video") or (out[0]["id"] if out else "")
+
+    # Never publish the contact address as plain text: email harvesters scan pages and
+    # JSON for anything shaped like an address. The page reassembles it on click.
+    site = dict(cfg.get("site", {}))
+    email = site.pop("contact_email", "").strip()
+    contact = None
+    if "@" in email:
+        user, domain = email.split("@", 1)
+        contact = [domain[::-1], user[::-1]]
+
     return {
-        "site": cfg.get("site", {}),
+        "site": site,
+        "contact": contact,
         "social": cfg.get("social", {}),
         "channel_url": "https://www.youtube.com/" + cfg.get("youtube", {}).get("handle", ""),
         "featured": featured,

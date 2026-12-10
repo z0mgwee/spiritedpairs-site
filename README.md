@@ -89,7 +89,7 @@ Edit `config.json` directly on github.com (pencil icon), commit, and the site re
 | Setting | What it does |
 |---|---|
 | `site.tagline`, `site.about` | Text on the page. |
-| `site.contact_email` | Shows a "Get in touch" button when set. |
+| `site.contact_email` | Shows a "Get in touch" button when set. The site publishes it scrambled so spam bots can't read it. |
 | `featured_video` | Video ID to show at the top. Leave `""` for the newest. |
 | `hidden_videos` | List of video IDs to leave off the site, e.g. `["abc123XYZ_0"]`. |
 | `hide_shorts` | `true` to leave Shorts off the site. |
