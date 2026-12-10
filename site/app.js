@@ -10,7 +10,9 @@
   // "Spirited Pairs - Cigar Name with Whiskey" -> { cigar, spirit }
   function splitPair(v) {
     if (v.cigar || v.spirit) return { cigar: v.cigar || "", spirit: v.spirit || "" };
-    const t = v.title.replace(/^\s*spirited\s*pairs\s*[-–—:|]+\s*/i, "").replace(/\s+/g, " ").trim();
+    const t = v.title.replace(/^\s*spirited\s*pairs\s*(?:[-–—:|]+\s*)?/i, "").replace(/\s+/g, " ").trim();
+    const iv = t.match(/interviews?\s*[-–—:|]\s*(.+)$/i);
+    if (iv) return { cigar: `Interview with ${iv[1]}`, spirit: "" };
     for (const sep of [/\s+(?:paired with|with(?: the)?|w\/)\s+/i, /\s+(?:and(?: the)?|&|\+)\s+/i]) {
       const m = t.match(sep);
       if (m) return { cigar: t.slice(0, m.index), spirit: t.slice(m.index + m[0].length) };
