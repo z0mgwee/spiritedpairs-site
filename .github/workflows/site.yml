@@ -1,0 +1,70 @@
+name: Update videos and publish site
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"   # check YouTube every 30 minutes
+    - cron: "17 6 1 * *"     # monthly keep-alive: GitHub pauses schedules after 60 days with no commits
+  push:
+    branches: [main]         # editing config.json or the site republishes right away
+  workflow_dispatch:         # "Run workflow" button on the Actions tab
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    outputs:
+      publish: ${{ steps.save.outputs.publish }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Fetch videos from YouTube
+        run: python3 update.py
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+
+      - name: Keep-alive
+        if: github.event.schedule == '17 6 1 * *'
+        run: date -u +%Y-%m-%d > data/heartbeat.txt
+
+      - name: Save changes
+        id: save
+        run: |
+          git add data site/data.json
+          changed=false
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Update video list"
+            git pull --rebase --quiet
+            git push
+            changed=true
+          fi
+          if [ "$changed" = true ] || [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "publish=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "No new videos; site left as is."
+          fi
+
+      - uses: actions/upload-pages-artifact@v4
+        if: steps.save.outputs.publish == 'true'
+        with:
+          path: site
+
+  deploy:
+    needs: update
+    if: needs.update.outputs.publish == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

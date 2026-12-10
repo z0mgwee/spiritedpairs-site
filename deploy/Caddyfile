@@ -1,0 +1,31 @@
+# Spirited Pairs web server.
+#
+# Default: plain HTTP on port 8080. Cloudflare Tunnel connects to this port and
+# handles HTTPS and the public internet, so no router ports need opening.
+# You can also browse it on your home network at http://<pi-address>:8080
+http://:8080 {
+	root * /opt/spiritedpairs/site
+	encode zstd gzip
+	file_server
+
+	header {
+		X-Content-Type-Options nosniff
+		Referrer-Policy strict-origin-when-cross-origin
+		X-Frame-Options SAMEORIGIN
+		-Server
+	}
+	header /data.json Cache-Control "no-cache"
+	header /*.css Cache-Control "public, max-age=3600"
+	header /*.js Cache-Control "public, max-age=3600"
+}
+
+# Alternative without Cloudflare: forward router ports 80 and 443 to the Pi,
+# point the domain's A record at your home IP, delete the block above, and
+# uncomment this. Caddy then gets HTTPS certificates automatically.
+#
+# spiritedpairs.com, www.spiritedpairs.com {
+# 	root * /opt/spiritedpairs/site
+# 	encode zstd gzip
+# 	file_server
+# 	header /data.json Cache-Control "no-cache"
+# }

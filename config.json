@@ -1,0 +1,35 @@
+{
+  "site": {
+    "title": "Spirited Pairs",
+    "tagline": "Cigar & whiskey pairings, reviewed.",
+    "about": "Reviewing cigars and whiskey as well as the people we meet while on this journey. New episodes show up here automatically as soon as they post on YouTube.",
+    "contact_email": ""
+  },
+
+  "youtube": {
+    "handle": "@SpiritedPairs",
+    "channel_id": "UCzs1sllGUHOJ3FW8pXzVLrg"
+  },
+
+  "featured_video": "",
+  "hidden_videos": [],
+  "hide_shorts": false,
+
+  "default_category": "Pairings",
+  "categories": [
+    { "name": "Interviews", "match": ["interview"] }
+  ],
+
+  "video_overrides": {
+    "VmTeKT4jvjw": { "cigar": "Apostate Endowment Petite Corona", "spirit": "Stranahan's Colorado" },
+    "xurolOsi1dI": { "cigar": "Arturo Fuente Double Chateau Maduro", "spirit": "1792 BIB Bottle Pick" },
+    "jKV51f4lebk": { "cigar": "Matilde Quadrata Toro Bravo", "spirit": "Heaven Hill BIB" }
+  },
+
+  "social": {
+    "youtube": "https://www.youtube.com/@SpiritedPairs",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": ""
+  }
+}

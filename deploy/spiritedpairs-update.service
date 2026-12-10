@@ -1,0 +1,16 @@
+[Unit]
+Description=Refresh Spirited Pairs videos from YouTube
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=__USER__
+WorkingDirectory=/opt/spiritedpairs
+EnvironmentFile=-/etc/spiritedpairs.env
+ExecStart=/opt/spiritedpairs/deploy/run-update.sh
+TimeoutStartSec=5min
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ReadWritePaths=/opt/spiritedpairs

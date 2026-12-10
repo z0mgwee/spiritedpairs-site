@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spirited Pairs | Cigar &amp; Whiskey Pairings</title>
+  <meta name="description" content="Reviewing cigars and whiskey as well as the people we meet while on this journey.">
+  <meta property="og:title" content="Spirited Pairs">
+  <meta property="og:description" content="Cigar &amp; whiskey pairings, reviewed.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#14100d">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#top" aria-label="Spirited Pairs home">Spirited <span>Pairs</span></a>
+    <nav>
+      <a href="#episodes">Episodes</a>
+      <a href="#about">About</a>
+      <a class="btn btn-small" data-channel href="https://www.youtube.com/@SpiritedPairs?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="player" id="player">
+        <button type="button" class="play-cover" id="play" aria-label="Play the latest episode">
+          <img id="hero-img" alt="">
+          <span class="play-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow" id="hero-eyebrow">Latest pairing</p>
+        <h1 id="hero-title" class="pair-title">Spirited Pairs</h1>
+        <p class="meta" id="hero-meta"></p>
+        <p class="desc" id="hero-desc"></p>
+        <div class="actions">
+          <a class="btn" id="hero-link" href="https://www.youtube.com/@SpiritedPairs" target="_blank" rel="noopener">Watch on YouTube</a>
+          <a class="btn btn-ghost" href="#episodes">All episodes</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="episodes" class="episodes" aria-labelledby="episodes-title">
+      <div class="section-head">
+        <h2 id="episodes-title">Every pairing</h2>
+        <div class="filters">
+          <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+          <label class="search">
+            <span class="visually-hidden">Search episodes</span>
+            <input type="search" id="q" placeholder="Search cigars or whiskey" autocomplete="off">
+          </label>
+        </div>
+      </div>
+      <p class="count" id="count" aria-live="polite"></p>
+      <ul class="grid" id="grid"></ul>
+      <p class="empty" id="empty" hidden>Nothing matches that search yet.</p>
+      <noscript><p class="empty">Turn on JavaScript to browse episodes, or <a href="https://www.youtube.com/@SpiritedPairs/videos">watch them on YouTube</a>.</p></noscript>
+    </section>
+
+    <section id="about" class="about" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <p id="about-text">Reviewing cigars and whiskey as well as the people we meet while on this journey.</p>
+      <div class="actions">
+        <a class="btn" data-channel href="https://www.youtube.com/@SpiritedPairs?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a>
+        <a class="btn btn-ghost" id="contact" hidden>Get in touch</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <ul class="social" id="social"></ul>
+    <p>&copy; <span id="year"></span> Spirited Pairs. Enjoy responsibly; 21+.</p>
+  </footer>
+
+  <template id="card">
+    <li class="card">
+      <a target="_blank" rel="noopener">
+        <div class="thumb"><img loading="lazy" alt=""><span class="tag"></span></div>
+        <div class="card-body">
+          <h3 class="pair-title"></h3>
+          <p class="meta"></p>
+        </div>
+      </a>
+    </li>
+  </template>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

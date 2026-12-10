@@ -1,0 +1,3 @@
+# data/ and site/data.json ARE committed: the GitHub workflow keeps the video archive there.
+*.tmp
+__pycache__/

@@ -1,0 +1,144 @@
+{
+  "site": {
+    "title": "Spirited Pairs",
+    "tagline": "Cigar & whiskey pairings, reviewed.",
+    "about": "Reviewing cigars and whiskey as well as the people we meet while on this journey. New episodes show up here automatically as soon as they post on YouTube.",
+    "contact_email": ""
+  },
+  "social": {
+    "youtube": "https://www.youtube.com/@SpiritedPairs",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": ""
+  },
+  "channel_url": "https://www.youtube.com/@SpiritedPairs",
+  "featured": "VmTeKT4jvjw",
+  "videos": [
+    {
+      "id": "VmTeKT4jvjw",
+      "title": "Spirited Pairs - Apostate Endowment Petite Corona Stranahan's Colorado",
+      "published": "2026-12-06T17:21:10+00:00",
+      "description": "This week we review the paring of Apostate's Endowment in the Petite Corona paired with the Stranahan's Colorado.",
+      "is_short": false,
+      "category": "Pairings",
+      "cigar": "Apostate Endowment Petite Corona",
+      "spirit": "Stranahan's Colorado"
+    },
+    {
+      "id": "UoC7Utn-GY8",
+      "title": "Spirited Pairs - Herrera Esteli Brazillian Maduro Robusto Grande with Balvenie 12 Doublewood",
+      "published": "2026-11-28T15:29:23+00:00",
+      "description": "This week's review is of a cigar I love saying the name of Herrera Esteli Brazillian Maduro Robusto Grande! And we have it alongside the first Scotch Whiskey I remember someone recommending, the Balvenie 12 Doublewood.",
+      "is_short": false,
+      "category": "Pairings"
+    },
+    {
+      "id": "tRk0-eHfeV8",
+      "title": "Spirited Pairs - Arturo Fuente Rosado Magnum 56  with Buffalo Trace Barrel Pick Old Fashioned",
+      "published": "2026-11-21T22:34:33+00:00",
+      "description": "This week we have a special review for those looking for a pairing this holiday. The Arturo Fuente Rosado Magnum 56 with an Old Fashioned made from Buffalo Trace Barrel Pick.",
+      "is_short": false,
+      "category": "Pairings"
+    },
+    {
+      "id": "ezK0KPo1M4Y",
+      "title": "Spirited Pairs - Adventura Blackfin's Parlay Toro with High West Bourbon",
+      "published": "2026-11-08T22:21:00+00:00",
+      "description": "This weeks pairing  review we return to the pirate story of Adventura Blackfin's Parlay with a pairing of High West Bourbon.",
+      "is_short": false,
+      "category": "Pairings"
+    },
+    {
+      "id": "kLbee6fzI8M",
+      "title": "Spirited Pairs - Drew Estate Nica Rustica Adobe Toro with Four Roses Single Barrel",
+      "published": "2026-11-01T18:05:35+00:00",
+      "description": "This week ware reviewing the pairing of the Drew Estate Nica Rustica Adobe Toro with a neat pour of the Four Roses Single Barrel.",
+      "is_short": false,
+      "category": "Pairings"
+    },
+    {
+      "id": "aQ83gChOM0M",
+      "title": "Spirited Pairs - Leaf by Oscar Corojo Toro with Hibiki Harmony",
+      "published": "2026-10-25T14:00:40+00:00",
+      "description": "This week's review is of the classics in my cigar life. Leaf by Oscar Corojo Toro with the Hibiki Harmony. Both of these have been staples in my time out at the lounge and with friends.",
+      "is_short": false,
+      "category": "Pairings"
+    },
+    {
+      "id": "C6XntjMTh8E",
+      "title": "Spirited Pairs - El Titan De Bronze Toro with  Elijah Craig Small Batch",
+      "published": "2026-10-19T00:07:30+00:00",
+      "description": "This weeks pairing review  is coming in with a boom! We have the first El Titan De Bronze Nicaragua Toro with the Elijah Craig Small Batch. Enjoy!",
+      "is_short": false,
+      "category": "Pairings"
+    },
+    {
+      "id": "D6FBJZ7l8jM",
+      "title": "Spirited Pairs - CLE Habano 50x5 with Dalmore 12",
+      "published": "2026-10-11T22:04:59+00:00",
+      "description": "This week we bring back another CLE. The Habano in the 50x5 and pair it with a pour of the Dalmore 12 year.",
+      "is_short": false,
+      "category": "Pairings"
+    },
+    {
+      "id": "6f8t-4WqqD8",
+      "title": "Spirited Pairs - Drew Estate Undercrown El Tigre Dominicano Toro with Uncle Nearest 1884",
+      "published": "2026-09-29T19:04:39+00:00",
+      "description": "In this weeks pairing we are looking at the Drew Estate Undercrown El Tigre Dominicano Toro paired with Uncle Nearest 1884!\n\nI did have some issues with lighting that seemed odd and unable to correct on post.",
+      "is_short": false,
+      "category": "Pairings"
+    },
+    {
+      "id": "jKV51f4lebk",
+      "title": "Spirited Pairs - Matilde Quadrata Toro Bravo Heaven Hill BIB",
+      "published": "2026-09-20T16:03:15+00:00",
+      "description": "This week we have the Matilde Quadrata Toro Bravo and the Heaven Hill BIB. Both are strong solo contenders and together they make a great Spirited Pair!",
+      "is_short": false,
+      "category": "Pairings",
+      "cigar": "Matilde Quadrata Toro Bravo",
+      "spirit": "Heaven Hill BIB"
+    },
+    {
+      "id": "0qq17wH_bxg",
+      "title": "SpiritedPairs - BLWK Killer Bee Robusto and the Whistlepig 6 year piggy back barrel pick",
+      "published": "2026-09-13T22:35:15+00:00",
+      "description": "This week we have two returns to the table, the Black Works Studio Killer Bee with the Whistlepig piggy back barrel pick.",
+      "is_short": false,
+      "category": "Pairings"
+    },
+    {
+      "id": "uthcukTrduA",
+      "title": "SpiritedPairs - ADVentura Blackfin's Parlay Toro and Talisker 10",
+      "published": "2026-09-06T21:21:15+00:00",
+      "description": "Welcome back to Spirited Pairs. This week, the ADVentura Blackfin's Parlay next to Talisker ten.\n\nBlackfin's Parlay is the peace treaty in ADVentura's pirate story, the truce between Barbarroja and Blue Eyed Jack. Ecuadorian Sumatra over Dominican binder and filler, rolled at their own Dominican factory. Six by fifty four toro, medium. It started last year as a sampler only belicoso with the blend kept quiet. This is the first year you can just buy it.\n\nTalisker ten comes off the Isle of Skye, the oldest distillery on the island, going back to eighteen thirty. Ninety one point six proof, ten y",
+      "is_short": false,
+      "category": "Pairings"
+    },
+    {
+      "id": "udXYcqx1-uw",
+      "title": "SpiritedPairs - Hooten Young Paladin Habano with the Penelope Artchitect",
+      "published": "2026-08-31T01:29:29+00:00",
+      "description": "This weeks pairing review is with a new stick and a returning whiskey. We have the Hooten Young Paladin Habano with the Penelope Architect.",
+      "is_short": false,
+      "category": "Pairings"
+    },
+    {
+      "id": "xurolOsi1dI",
+      "title": "SpiritedPairs - Arturo Fuente Double Chateau Maduro 1792 BIB Bottle Pick",
+      "published": "2026-08-25T22:48:51+00:00",
+      "description": "We are looking at the last pairing of the month of August! This week we have the Arturo Fuente Double Chateau Maduro pairing with the 1792 Bottled in Bond Bottle Pick for Stag.",
+      "is_short": false,
+      "category": "Pairings",
+      "cigar": "Arturo Fuente Double Chateau Maduro",
+      "spirit": "1792 BIB Bottle Pick"
+    },
+    {
+      "id": "GWsF43VTPfs",
+      "title": "SpiritedPairs - CLE Corojo 11/18  with Glenfiddich 12",
+      "published": "2026-08-16T21:27:01+00:00",
+      "description": "This week we look at the pairing of the CLE Corona 11/18 with Glenfiddich 12.",
+      "is_short": false,
+      "category": "Pairings"
+    }
+  ]
+}
