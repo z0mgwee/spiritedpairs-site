@@ -16,7 +16,7 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
 body {
   margin: 0;
   background:
@@ -40,17 +40,14 @@ a { color: inherit; }
 .top {
   position: sticky; top: 0; z-index: 10;
   display: flex; align-items: center; justify-content: space-between; gap: 1rem;
-  padding: .9rem max(1.25rem, calc((100% - var(--max)) / 2));
+  padding: .55rem max(1.25rem, calc((100% - var(--max)) / 2));
   background: rgba(20, 16, 13, .86);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--line);
 }
-.brand {
-  font: 600 1.45rem/1 var(--serif);
-  letter-spacing: .01em;
-  text-decoration: none;
-}
-.brand span { color: var(--accent); font-style: italic; }
+.brand { display: block; line-height: 0; }
+/* The logo art has a black background; "lighten" lets the header color show through it. */
+.brand img { height: 48px; width: auto; mix-blend-mode: lighten; }
 nav { display: flex; align-items: center; gap: 1.4rem; }
 nav a:not(.btn) { color: var(--muted); text-decoration: none; font-size: .95rem; }
 nav a:not(.btn):hover { color: var(--text); }
@@ -171,11 +168,14 @@ h2 { margin: 0; font: 600 clamp(1.5rem, 2.6vw, 2rem)/1.2 var(--serif); }
 
 /* About */
 .about {
+  display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  align-items: center; gap: clamp(1.5rem, 4vw, 3rem);
   margin: 3.5rem 0 0; padding: clamp(1.75rem, 4vw, 3rem);
   border-radius: calc(var(--radius) * 1.6);
   background: linear-gradient(135deg, var(--surface-2), var(--surface));
   border: 1px solid var(--line);
 }
+.about-logo { width: 100%; max-width: 420px; height: auto; justify-self: center; mix-blend-mode: lighten; }
 .about p { max-width: 62ch; margin: .8rem 0 1.5rem; color: #d6cab8; font-size: 1.05rem; }
 
 footer {
@@ -189,8 +189,13 @@ footer p { margin: 0; }
 .social a:hover { color: var(--accent); }
 
 @media (max-width: 820px) {
-  .hero { grid-template-columns: 1fr; }
+  .hero, .about { grid-template-columns: 1fr; }
+  .about-logo { max-width: 320px; }
   nav a:not(.btn) { display: none; }
+  .brand img { height: 38px; }
+}
+@media (max-width: 400px) {
+  .brand img { height: 32px; }
 }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; scroll-behavior: auto !important; }
