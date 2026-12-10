@@ -47,7 +47,7 @@ a { color: inherit; }
 }
 .brand { display: block; line-height: 0; }
 /* The logo art has a black background; "lighten" lets the header color show through it. */
-.brand img { height: 48px; width: auto; mix-blend-mode: lighten; }
+.brand img { height: 24px; width: auto; mix-blend-mode: lighten; }
 nav { display: flex; align-items: center; gap: 1.4rem; }
 nav a:not(.btn) { color: var(--muted); text-decoration: none; font-size: .95rem; }
 nav a:not(.btn):hover { color: var(--text); }
@@ -192,10 +192,10 @@ footer p { margin: 0; }
   .hero, .about { grid-template-columns: 1fr; }
   .about-logo { max-width: 320px; }
   nav a:not(.btn) { display: none; }
-  .brand img { height: 38px; }
+  .brand img { height: 19px; }
 }
 @media (max-width: 400px) {
-  .brand img { height: 32px; }
+  .brand img { height: 16px; }
 }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; scroll-behavior: auto !important; }
