@@ -15,8 +15,16 @@
   "tiktok": ""
  },
  "channel_url": "https://www.youtube.com/@SpiritedPairs",
- "featured": "VmTeKT4jvjw",
+ "featured": "T_ls98njopE",
  "videos": [
+  {
+   "id": "T_ls98njopE",
+   "title": "SpiritedPairs - Hooten Young Paladin Connecticut with Widow Jane Baby Jane",
+   "published": "2026-12-13T21:52:15Z",
+   "description": "This week we have our review of the Hooten Young Paladin Connecticut paired with the Baby Jane from the Widow Jane Distilling Company.",
+   "is_short": false,
+   "category": "Pairings"
+  },
   {
    "id": "VmTeKT4jvjw",
    "title": "Spirited Pairs - Apostate Endowment Petite Corona Stranahan's Colorado",
