@@ -6,7 +6,12 @@ on:
     - cron: "17 6 1 * *"     # monthly keep-alive: GitHub pauses schedules after 60 days with no commits
   push:
     branches: [main]         # editing config.json or the site republishes right away
-  workflow_dispatch:         # "Run workflow" button on the Actions tab
+  workflow_dispatch:         # "Run workflow" button, and the outside 15-minute timer (cron-job.org)
+    inputs:
+      force:
+        description: "Republish even if no videos changed"
+        type: boolean
+        default: true        # the button republishes; the timer sends force=false
 
 permissions:
   contents: write
@@ -47,7 +52,7 @@ jobs:
             git push
             changed=true
           fi
-          if [ "$changed" = true ] || [ "${{ github.event_name }}" != "schedule" ]; then
+          if [ "$changed" = true ] || [ "${{ github.event_name }}" = "push" ] || [ "${{ inputs.force }}" = "true" ]; then
             echo "publish=true" >> "$GITHUB_OUTPUT"
           else
             echo "No new videos; site left as is."
